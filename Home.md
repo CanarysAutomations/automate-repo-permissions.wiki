@@ -1,4 +1,4 @@
-# Automate team repository access
+# Automate teams repository access
 
 Using this tool, users can provide GitHub Teams access to repositories with varying access levels. The tool with the help of few inputs will 
 
