@@ -1,24 +1,24 @@
-### Overview
+# Overview
 
-Using this tool bulk repository access can be given to the respective teams. With an Excel file as Input, the permissions are granted to the teams.
+Using this tool, access to the bulk repository can be provided to the appropriate teams. Permissions are given to teams with an excel file as input.
 
-#### Sample Excel File
-
-![img](./images/excel-window.png)
-
-#### Required Inputs
+## Required Inputs
 
 - Excel file source
 - Authorized GitHub PAT
 - Organization Name
 - Worksheet name where the data is present
 
-#### Run With cmd
+## Sample Excel File
 
-Download the exe [from here](https://github.com/CanarysAutomations/bulk-repository-team-access/releases/tag/v1.0) and run it, specify the required inputs 
+![img](./images/excel-window.png)
+
+### Run With command line
+
+Download the exe [from here](https://github.com/CanarysAutomations/bulk-repository-team-access/releases/tag/v1.0) and run. Specify the required inputs as shown below. 
 
 ![img](./images/cli-window.png)
 
-#### Output
+### Outputs
 
-Based on the mapping of repositories to its respective teams from the excel input, the permissions will be provided.
+The permissions are given based on the mapping of repositories from the excel input to their respective teams
