@@ -15,6 +15,6 @@ Using this tool bulk repository access can be given to the respective teams. Wit
 
 #### Run With cmd
 
-Download the exe and run it, specify the required inputs 
+Download the exe [from here](https://github.com/CanarysAutomations/bulk-repository-team-access/releases/tag/v1.0) and run it, specify the required inputs 
 
 ![img](./images/cli-window.png)
