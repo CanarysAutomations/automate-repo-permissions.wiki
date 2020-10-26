@@ -27,3 +27,6 @@ The endpoints used in the tool are GitHub's Rest API v3. A series of endpoints a
 - Excel File with Team Names, Repository and permissions
 - GitHub PAT Token must be authorized to access the required organization
 
+### Usage
+
+- [Repository to Teams Access](https://github.com/CanarysAutomations/automate-repository-team-access/wiki/Repository-Teams-Access)
