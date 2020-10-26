@@ -1,8 +1,8 @@
 # Automate Repository access to GitHub Teams
 
-The tool will communicate with the repositories and organisations of GitHub. The tool with the help of few inputs will 
+Using this tool, users can provide GitHub Teams access to repositories with varying access levels. The tool with the help of few inputs will 
 
-- Giving teams bulk access to the mapped repositories in the excel file
+- Give teams bulk access to the mapped repositories based on the inputs in the excel file
 
 With each release, the updated exe file will be available 
 
