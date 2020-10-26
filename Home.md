@@ -15,4 +15,4 @@ With each release, the updated exe file will be available
 
 ### Usage
 
-- [Repository to Teams Access](https://github.com/CanarysAutomations/automate-repository-team-access/wiki/Repository-Teams-Access)
+- [Teams Repository Access](https://github.com/CanarysAutomations/automate-repository-team-access/wiki/Teams-Repository -Access)
