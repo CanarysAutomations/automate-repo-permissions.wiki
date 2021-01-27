@@ -15,7 +15,7 @@ Using this tool, access to the bulk repository can be provided to the appropriat
 
 ### Run With command line
 
-Download the exe [from here](https://github.com/CanarysAutomations/bulk-repository-team-access/releases/tag/v1.0) and run. Specify the required inputs as shown below. 
+Download the exe [from here](https://github.com/CanarysAutomations/bulk-repository-team-access/releases) and run. Specify the required inputs as shown below. 
 
 ![img](./images/cli-window.png)
 
